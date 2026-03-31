@@ -2,7 +2,7 @@
 
 
 
-I'm learning git step by step.
+Learning Git and GitHub step by step.
 
 
 
@@ -13,8 +13,4 @@ Basic instructions:
 2\. Make commits with clear messages
 
 3\. Open pull requests for code review
-
-
-
-
 

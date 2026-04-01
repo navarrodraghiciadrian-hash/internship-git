@@ -7,13 +7,15 @@ def calculator(number1, number2, operation):
         result = number1 * number2
     elif operation == "/":
         result = number1 / number2
+    elif operation == "**":
+        result = number1 ** number2
     else:
         result = "Incorrect operation sign"
     print(result)
     return(result)
-#if __name__=="__main__":
-    number1 = float(input("Introduce the first number: "))
-    number2 = float(input("Introduce the second number: "))
-    operation = input("Introduce an operation sign(+,-,*,/): ")
-    print("result:", calculator(number1, number2, operation))
-    
+
+#number1 = float(input("Introduce the first number: "))
+#number2 = float(input("Introduce the second number: "))
+#operation = input("Introduce an operation sign(+,-,*,/): ")
+#print("result:", calculator(number1, number2, operation))
+   

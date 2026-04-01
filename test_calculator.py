@@ -13,6 +13,9 @@ class TestCalculator(unittest.TestCase):
 
     def test_division(self):
         self.assertEqual(calculator(10, 2, "/"), 5)
+
+    def test_division(self):
+        self.assertEqual(calculator(5, 2, "**"), 25)
     
     def test_invalid_operation(self):
         self.assertEqual(calculator(2, 3, "^"), "Incorrect operation sign")
